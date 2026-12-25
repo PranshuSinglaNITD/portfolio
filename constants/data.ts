@@ -176,7 +176,7 @@ export const portfolioData = {
     }
   ],
   profiles: {
-    leetcode: { rating: 1712, problems: "350+", link: "https://leetcode.com/u/aZB1VytZJf" },
-    codeforces: { rating: 1030, rank: "Newbie", link: "#" },
+    leetcode: { rating: 1943, problems: "550+", link: "https://leetcode.com/u/aZB1VytZJf" },
+    codeforces: { rating: 1300+, rank: "Pupil", link: "https://codeforces.com/profile/pranshusingla662" },
   }
 }
